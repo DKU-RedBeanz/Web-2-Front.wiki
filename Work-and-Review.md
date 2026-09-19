@@ -54,7 +54,7 @@ PR은 작업 내용을 함께 확인하고 팀 코드에 합치기 위한 요청
 
 [Issue 템플릿](https://github.com/DKU-RedBeanz/Web-2-Front/blob/691672212169b05279c0a9ad6bbd11a91e6e8095/.github/ISSUE_TEMPLATE/task.md) · [PR 템플릿](https://github.com/DKU-RedBeanz/Web-2-Front/blob/691672212169b05279c0a9ad6bbd11a91e6e8095/.github/pull_request_template.md)
 
-템플릿은 초기 문서 PR에 포함되어 있습니다. 위 링크는 초기 문서 커밋을 가리키며, main 병합 후 GitHub의 새 이슈·PR 화면에 적용됩니다.
+템플릿은 [초기 문서 PR #3](https://github.com/DKU-RedBeanz/Web-2-Front/pull/3)에 포함되어 있습니다. 위 링크는 초기 문서 커밋을 가리키며, main 병합 후 GitHub의 새 이슈·PR 화면에 적용됩니다.
 
 ## 6. 의견을 반영해요 — 리뷰
 

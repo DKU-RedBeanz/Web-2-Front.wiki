@@ -6,7 +6,7 @@
 - [x] 담당자 조예찬 및 와이어프레임·React Router 과제 기록
 - [x] 프론트 과제 이슈 [#1](https://github.com/DKU-RedBeanz/Web-2-Front/issues/1)·[#2](https://github.com/DKU-RedBeanz/Web-2-Front/issues/2) 생성
 - [x] 프론트 위키·협업·Sprint 1 안내 작성
-- [ ] README·Issue/PR 템플릿 초기 문서 PR 리뷰·main 병합 — 멘토
+- [ ] README·Issue/PR 템플릿 [PR #3](https://github.com/DKU-RedBeanz/Web-2-Front/pull/3) 리뷰·main 병합 — 멘토, 열린 상태
 - [ ] 조예찬님 GitHub 계정 확인·저장소 Write 접근·Assignee 지정 — 멘토
 - [ ] dev 생성·브랜치 보호·리뷰 설정 — 멘토, 이번 문서 작업에는 미포함
 - [ ] Node.js·패키지 관리자·라이브러리 버전·언어·빌드 도구 확정 — 조예찬·멘토
