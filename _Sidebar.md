@@ -9,6 +9,7 @@
 
 - [과제 운영 및 기록](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Assignments)
 - [Sprint 1 — 와이어프레임 및 페이지 뼈대](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Sprint-1)
+- [Sprint 2 — 3주차 프론트엔드 과제](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Sprint-2)
 
 ## 기타
 

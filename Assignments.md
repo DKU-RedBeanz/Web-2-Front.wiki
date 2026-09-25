@@ -1,10 +1,11 @@
 # Process — 과제 운영 및 기록
 
-스프린트는 일정 기간 함께 진행할 작업 묶음입니다. 이번 프론트 과제는 와이어프레임과 페이지 이동 구조를 준비하는 **Sprint 1**입니다.
+스프린트는 일정 기간 함께 진행할 작업 묶음입니다. 이번 프론트 과제는 전체 라우팅·공통 스타일·인증 및 마이페이지 UI를 구현하는 **Sprint 2(3주차)**입니다.
 
 | 스프린트 | 담당 | 주제 | 제출 기한 | 상태 |
 |---|---|---|---|---|
 | [Sprint 1](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Sprint-1) | 조예찬 | 와이어프레임·React Router 페이지 뼈대 | 2026-09-23(수) | 이슈 등록·작업 결과 미확인 |
+| [Sprint 2](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Sprint-2) | 조예찬 | 전체 라우팅·공통 스타일·인증 및 마이페이지 UI | 2026-09-30(수) 회의 시작 전 | 이슈 등록 |
 
 ## 과제 컨벤션
 
@@ -18,6 +19,6 @@
 
 작업 범위 확인 → 설계·구현 → 결과 공유 → 멘토 리뷰 → 수정 반영 → 완료 확인 순서로 진행합니다. 남은 일은 완료로 표시하지 않고 다음 일정을 함께 정합니다.
 
-이후 Sprint 2, Sprint 3는 별도 페이지로 추가합니다. 다음 스프린트의 구현 범위는 요구사항·와이어프레임·ERD 검토 후 확정합니다.
+이후 스프린트는 별도 페이지로 추가합니다. 다음 스프린트의 구현 범위는 요구사항·와이어프레임·ERD 검토 후 확정합니다.
 
 [Home](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Home) · [작업 및 리뷰 절차](https://github.com/DKU-RedBeanz/Web-2-Front/wiki/Work-and-Review)
